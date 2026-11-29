@@ -1,8 +1,8 @@
 {
- "generated": "2026-11-29 05:17 IST",
+ "generated": "2026-11-29 13:13 IST",
  "weather": {
   "archive": {
-   "updated": "2026-11-29 05:17 IST",
+   "updated": "2026-11-29 13:13 IST",
    "url": "https://archive-api.open-meteo.com/v1/archive?latitude=17.69&longitude=83.22&start_date=2026-01-01&end_date=2026-11-28&hourly=temperature_2m,relative_humidity_2m,surface_pressure,shortwave_radiation,wind_speed_10m,precipitation,cloud_cover,dew_point_2m&timezone=Asia%2FKolkata",
    "last_valid": "2026-11-28 22:00:00"
   },
@@ -13,15 +13,15 @@
    "to": "2026-12-01 23:00:00"
   },
   "ishrae": {
-   "updated": "2026-11-29 05:17 IST",
+   "updated": "2026-11-29 13:13 IST",
    "url": "https://climate.onebuilding.org/WMO_Region_2_Asia/IND_India/AP_Andhra_Pradesh/IND_AP_Vishakhapatnam.431500_ISHRAE2014.zip",
    "note": "kept out of git (ISHRAE licence)"
   },
-  "last_attempt": "2026-11-29 05:17 IST",
+  "last_attempt": "2026-11-29 13:13 IST",
   "credit": "Weather data by Open-Meteo.com",
   "errors": {
    "archive": "2026-11-28 13:34 IST: HTTP Error 500: Internal Server Error",
-   "forecast": "2026-11-28 13:34 IST: <urlopen error _ssl.c:994: The handshake operation timed out>",
+   "forecast": "2026-11-29 13:13 IST: <urlopen error _ssl.c:994: The handshake operation timed out>",
    "ishrae": "2026-11-22 00:59 IST: <urlopen error [Errno 110] Connection timed out>"
   }
  },
@@ -13527,7 +13527,7 @@
       71.024,
       90.379,
       4.0,
-      19.0,
+      11.0,
       0.0,
       0.0,
       81.406,
@@ -26963,7 +26963,7 @@
       82.681,
       93.985,
       4.0,
-      19.0,
+      11.0,
       0.0,
       0.0,
       88.289,
@@ -40399,7 +40399,7 @@
       74.416,
       90.495,
       4.0,
-      19.0,
+      11.0,
       0.0,
       0.0,
       81.842,
@@ -53835,7 +53835,7 @@
       79.037,
       93.321,
       4.0,
-      19.0,
+      11.0,
       0.0,
       0.0,
       85.877,
