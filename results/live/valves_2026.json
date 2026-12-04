@@ -1,8 +1,8 @@
 {
- "generated": "2026-12-04 20:34 IST",
- "days": 337,
+ "generated": "2026-12-05 04:07 IST",
+ "days": 338,
  "first": "2026-01-01",
- "last": "2026-12-03",
+ "last": "2026-12-04",
  "design": "current (final design)",
  "chosen": "sv_txv",
  "rows": [
@@ -10,8 +10,8 @@
    "key": "days_full_solar_wax",
    "label": "Days fully on solar + wax",
    "unit": "days",
-   "eev": 318.0,
-   "sv_txv": 320.0,
+   "eev": 319.0,
+   "sv_txv": 321.0,
    "change": 2.0
   },
   {
@@ -42,31 +42,31 @@
    "key": "hours_above_8C",
    "label": "Hours with room air above 8 \u00b0C",
    "unit": "h",
-   "eev": 534.0,
-   "sv_txv": 533.0,
+   "eev": 535.0,
+   "sv_txv": 534.0,
    "change": -1.0
   },
   {
    "key": "comp_kWh",
    "label": "Compressor energy",
    "unit": "kWh",
-   "eev": 994.93,
-   "sv_txv": 994.26,
+   "eev": 997.3,
+   "sv_txv": 996.65,
    "change": -0.66
   },
   {
    "key": "wax_stored_kWh",
    "label": "Cold stored in the wax",
    "unit": "kWh",
-   "eev": 1091.94,
-   "sv_txv": 1036.33,
-   "change": -55.61
+   "eev": 1094.84,
+   "sv_txv": 1039.04,
+   "change": -55.81
   }
  ],
  "sv_txv_extra": {
-  "sv_b_on_h": 1691.75,
-  "sv_b_switch_ons_per_day": 21.46,
-  "sv_a_on_h": 3337.42,
+  "sv_b_on_h": 1696.33,
+  "sv_b_switch_ons_per_day": 21.47,
+  "sv_a_on_h": 3346.67,
   "both_shut_while_running_steps": 0.0
  },
  "assumptions": {
@@ -91,19 +91,19 @@
   "chosen": "Chosen: solenoid + TXV \u2013 lowest cost, proven, enough control because the compressor is inverter-driven."
  },
  "headline": {
-  "days_full_solar_wax": 320.0,
+  "days_full_solar_wax": 321.0,
   "grid_h": 119.92,
   "grid_kWh": 17.03,
   "wax_sunset_avg": 97.25,
-  "hours_above_8C": 533.0,
-  "days": 337.0
+  "hours_above_8C": 534.0,
+  "days": 338.0
  },
  "headline_eev": {
-  "days_full_solar_wax": 318.0,
+  "days_full_solar_wax": 319.0,
   "grid_h": 138.83,
   "grid_kWh": 19.51,
   "wax_sunset_avg": 96.87,
-  "hours_above_8C": 534.0,
-  "days": 337.0
+  "hours_above_8C": 535.0,
+  "days": 338.0
  }
 }
