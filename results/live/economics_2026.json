@@ -9403,8 +9403,8 @@
     0.07932,
     0.07822,
     0.06703,
-    0.05611,
-    0.05501
+    0.05623,
+    0.05514
    ]
   ],
   "go_run_h": [
@@ -18297,8 +18297,8 @@
     0.1641,
     0.1647,
     0.14411,
-    0.12506,
-    0.12679
+    0.12533,
+    0.12631
    ]
   ],
   "ours_kWh": [
@@ -36093,57 +36093,57 @@
  "result": {
   "days": 342,
   "per_year": {
-   "a_grid_only": 10245.578346198832,
-   "b_diesel_only": 92190.09409925438,
-   "c_grid_diesel": 35531.9665296345,
+   "a_grid_only": 10245.580480701756,
+   "b_diesel_only": 92190.09633247806,
+   "c_grid_diesel": 35531.96866413742,
    "d_ours_vs_a": 145.4072058479532,
    "d_ours_vs_b": 1354.1410863157896,
    "d_ours_vs_c": 378.70997044590644,
-   "fuel_b_L": 991.2913344005848,
+   "fuel_b_L": 991.2913584137427,
    "fuel_c_L": 307.8002128508772,
-   "go_kWh": 1280.697293274854,
+   "go_kWh": 1280.6975600877195,
    "ours_kWh": 18.17590073099415,
-   "go_run_h": 2428.328585672515,
+   "go_run_h": 2428.3283615497076,
    "cut_run_h_c": 730.3461096491228,
    "ours_kWh_in_cuts": 3.469719883040935
   },
   "energy_saving_yr": {
-   "vs_grid": 10100.17114035088,
-   "vs_diesel": 90835.95301293858,
-   "vs_mixed": 35153.256559188594
+   "vs_grid": 10100.173274853803,
+   "vs_diesel": 90835.95524616227,
+   "vs_mixed": 35153.25869369152
   },
   "extras_yr": {
    "ours_INR_yr": 6168.0,
    "genset_capex_INR_yr": 4500.0
   },
   "genset_upkeep_yr": {
-   "b": 7284.985757017545,
+   "b": 7284.985084649123,
    "c": 2191.0383289473684
   },
   "net_saving_yr": {
-   "vs_grid": 3932.17114035088,
-   "vs_diesel": 91952.93876995613,
-   "vs_mixed": 35676.29488813596
+   "vs_grid": 3932.1732748538034,
+   "vs_diesel": 91952.94033081138,
+   "vs_mixed": 35676.297022638886
   },
   "produce_value_yr": 438000.0,
   "total_with_produce_yr": {
-   "vs_grid": 441932.17114035087,
-   "vs_diesel": 529952.9387699561,
-   "vs_mixed": 473676.294888136
+   "vs_grid": 441932.1732748538,
+   "vs_diesel": 529952.9403308114,
+   "vs_mixed": 473676.2970226389
   },
   "payback_years": {
    "vs_grid|no_subsidy|energy": null,
-   "vs_grid|no_subsidy|with_produce": 0.43174046258651955,
+   "vs_grid|no_subsidy|with_produce": 0.4317404605012419,
    "vs_grid|subsidy|energy": null,
-   "vs_grid|subsidy|with_produce": 0.2806313006812377,
-   "vs_diesel|no_subsidy|energy": 2.080780248749413,
-   "vs_diesel|no_subsidy|with_produce": 0.3600319689571967,
-   "vs_diesel|subsidy|energy": 1.3504858319088338,
-   "vs_diesel|subsidy|with_produce": 0.23402077982217784,
-   "vs_mixed|no_subsidy|energy": 5.40793655571265,
-   "vs_mixed|no_subsidy|with_produce": 0.402806731219386,
-   "vs_mixed|subsidy|energy": 3.4986756416955473,
-   "vs_mixed|subsidy|with_produce": 0.2618243752926009
+   "vs_grid|subsidy|with_produce": 0.2806312993258072,
+   "vs_diesel|no_subsidy|energy": 2.0807802131728814,
+   "vs_diesel|no_subsidy|with_produce": 0.3600319678968048,
+   "vs_diesel|subsidy|energy": 1.350485808899712,
+   "vs_diesel|subsidy|with_produce": 0.2340207791329231,
+   "vs_mixed|no_subsidy|energy": 5.407936227617203,
+   "vs_mixed|no_subsidy|with_produce": 0.4028067294042389,
+   "vs_mixed|subsidy|energy": 3.4986754305607954,
+   "vs_mixed|subsidy|with_produce": 0.2618243741127553
   },
   "capex": 190800.0,
   "capex_after_subsidy": 124020.0,
@@ -36237,26 +36237,26 @@
     "d_ours_vs_c": 11.963434
    },
    "2026-12": {
-    "a_grid_only": 181.87944000000005,
-    "b_diesel_only": 1736.9718345,
-    "c_grid_diesel": 688.4142175,
+    "a_grid_only": 181.88144000000005,
+    "b_diesel_only": 1736.973927,
+    "c_grid_diesel": 688.4162174999999,
     "d_ours_vs_a": 0.0,
     "d_ours_vs_b": 0.0,
     "d_ours_vs_c": 0.0
    }
   },
   "per_day_avg": {
-   "a_grid_only": 28.07007766081872,
-   "b_diesel_only": 252.5756002719298,
-   "c_grid_diesel": 97.34785350584794,
+   "a_grid_only": 28.070083508771933,
+   "b_diesel_only": 252.57560639035086,
+   "c_grid_diesel": 97.34785935380116,
    "d_ours_vs_a": 0.3983759064327485,
    "d_ours_vs_b": 3.7099755789473687,
    "d_ours_vs_c": 1.037561562865497,
-   "fuel_b_L": 2.715866669590643,
+   "fuel_b_L": 2.715866735380117,
    "fuel_c_L": 0.8432882543859649,
-   "go_kWh": 3.50875970760234,
+   "go_kWh": 3.5087604385964917,
    "ours_kWh": 0.04979698830409356,
-   "go_run_h": 6.6529550292397674,
+   "go_run_h": 6.652954415204678,
    "cut_run_h_c": 2.000948245614035,
    "ours_kWh_in_cuts": 0.009506081871345027
   },
