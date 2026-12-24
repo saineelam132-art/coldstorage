@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-24 00:39 IST",
+ "generated": "2026-12-24 07:05 IST",
  "days": 357,
  "first": "2026-01-01",
  "last": "2026-12-23",
@@ -50,21 +50,21 @@
    "key": "comp_kWh",
    "label": "Compressor energy",
    "unit": "kWh",
-   "eev": 1039.06,
-   "sv_txv": 1038.44,
+   "eev": 1039.05,
+   "sv_txv": 1038.43,
    "change": -0.62
   },
   {
    "key": "wax_stored_kWh",
    "label": "Cold stored in the wax",
    "unit": "kWh",
-   "eev": 1147.36,
-   "sv_txv": 1087.37,
-   "change": -59.99
+   "eev": 1147.35,
+   "sv_txv": 1087.35,
+   "change": -60.0
   }
  ],
  "sv_txv_extra": {
-  "sv_b_on_h": 1779.5,
+  "sv_b_on_h": 1779.42,
   "sv_b_switch_ons_per_day": 21.54,
   "sv_a_on_h": 3523.58,
   "both_shut_while_running_steps": 0.0
